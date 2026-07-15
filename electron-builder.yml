@@ -1,0 +1,9 @@
+appId: com.tomi.song-admin
+productName: 点歌后台管理
+directories:
+  output: dist
+mac:
+  target: dir
+  identity: null
+  hardenedRuntime: false
+  gatekeeperAssess: false
